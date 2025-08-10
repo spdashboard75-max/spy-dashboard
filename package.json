@@ -1,0 +1,52 @@
+{
+  "name": "spy-dashboard",
+  "version": "1.0.0",
+  "description": "Interactive SPY (S&P 500) performance dashboard with historical data analysis and future predictions",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "python3 -m http.server 8000",
+    "dev": "live-server --port=8080 --open=/index.html",
+    "build": "echo 'No build process needed - static files'",
+    "test": "echo 'No tests configured'",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": [
+    "spy",
+    "s&p500",
+    "stock-market",
+    "dashboard",
+    "financial-analysis",
+    "predictions",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "author": "SPY Dashboard Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/spy-dashboard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/spy-dashboard/issues"
+  },
+  "homepage": "https://username.github.io/spy-dashboard",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "config": {
+    "baseValue": 140,
+    "dataSource": "assets/js/data.js",
+    "predictionMaxYear": 2035
+  }
+}

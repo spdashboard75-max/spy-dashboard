@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPY Performance Dashboard</title>
+    <meta name="description" content="Interactive dashboard for SPY (S&P 500) performance analysis and prediction">
+    <meta name="keywords" content="SPY, S&P 500, stock market, dashboard, prediction, analysis">
+    <meta name="author" content="SPY Dashboard">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/email-signup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>SPY Performance Dashboard</h1>
+            <p>Historical data and future predictions based on $140 base value</p>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-button active" onclick="openTab(event, 'data-table')">Historical Data</button>
+            <button class="tab-button" onclick="openTab(event, 'prediction')">Prediction Tool</button>
+            <button class="tab-button" onclick="openTab(event, 'analytics')">Analytics</button>
+        </div>
+
+        <div id="data-table" class="tab-content active">
+            <div class="info-box">
+                <h3>About This Data</h3>
+                <p>This table shows SPY (S&P 500 ETF) monthly percentage returns and calculated values based on a $140 starting value. 
+                   Green cells indicate positive returns, red cells indicate negative returns. Values are calculated cumulatively from the base value.</p>
+            </div>
+            
+            <div class="table-container">
+                <table id="dataTable">
+                    <thead>
+                        <tr>
+                            <th class="year-column">Year</th>
+                            <th>Jan</th>
+                            <th>Feb</th>
+                            <th>Mar</th>
+                            <th>Apr</th>
+                            <th>May</th>
+                            <th>Jun</th>
+                            <th>Jul</th>
+                            <th>Aug</th>
+                            <th>Sep</th>
+                            <th>Oct</th>
+                            <th>Nov</th>
+                            <th>Dec</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div id="prediction" class="tab-content">
+            <div class="info-box">
+                <h3>Prediction Model</h3>
+                <p>This prediction tool uses historical average returns to estimate future values. 
+                   The model calculates the average return for each month across all historical data and applies it to project future values.</p>
+            </div>
+
+            <div class="prediction-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="predictionYear">Select Year:</label>
+                        <select id="predictionYear">
+                            <option value="">Select Year</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="predictionMonth">Select Month:</label>
+                        <select id="predictionMonth">
+                            <option value="">Select Month</option>
+                            <option value="0">January</option>
+                            <option value="1">February</option>
+                            <option value="2">March</option>
+                            <option value="3">April</option>
+                            <option value="4">May</option>
+                            <option value="5">June</option>
+                            <option value="6">July</option>
+                            <option value="7">August</option>
+                            <option value="8">September</option>
+                            <option value="9">October</option>
+                            <option value="10">November</option>
+                            <option value="11">December</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="predict-button" onclick="generatePrediction()">Generate Prediction</button>
+                
+                <div id="predictionResult" class="prediction-result" style="display: none;">
+                    <h3>Prediction Result</h3>
+                    <div id="predictionDetails"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="analytics" class="tab-content">
+            <div class="info-box">
+                <h3>Market Analytics</h3>
+                <p>Statistical analysis and insights from the historical SPY data.</p>
+            </div>
+            
+            <div class="analytics-grid">
+                <div class="analytics-card">
+                    <h4>Best Performing Months</h4>
+                    <div id="bestMonths"></div>
+                </div>
+                <div class="analytics-card">
+                    <h4>Worst Performing Months</h4>
+                    <div id="worstMonths"></div>
+                </div>
+                <div class="analytics-card">
+                    <h4>Annual Performance</h4>
+                    <div id="annualPerformance"></div>
+                </div>
+                <div class="analytics-card">
+                    <h4>Key Statistics</h4>
+                    <div id="keyStats"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 SPY Dashboard. Built for educational and analysis purposes.</p>
+            <p><small>Disclaimer: This tool is for educational purposes only and should not be used for investment decisions.</small></p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/calculations.js"></script>
+    <script src="assets/js/predictions.js"></script>
+    <script src="assets/js/analytics.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/email-signup.js"></script>
+</body>
+</html>
