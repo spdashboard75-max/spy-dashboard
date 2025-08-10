@@ -2,6 +2,10 @@
 
 A web dashboard for tracking SPY (S&P 500 ETF) performance with monthly data analysis and predictions.
 
+## 🚀 Live Demo
+
+Visit the live dashboard: `https://YOUR_USERNAME.github.io/YOUR_REPO_NAME`
+
 ## Features
 
 - Historical monthly percentage returns display
@@ -13,11 +17,16 @@ A web dashboard for tracking SPY (S&P 500 ETF) performance with monthly data ana
 
 ## Getting Started
 
-1. Open `index.html` in a web browser
-2. Navigate through the tabs to explore different features:
+### Local Development
+1. Clone this repository
+2. Open `index.html` in a web browser
+3. Navigate through the tabs to explore different features:
    - **Historical Data**: View monthly returns and calculated values
    - **Prediction Tool**: Estimate future values based on historical averages
    - **Analytics**: See market statistics and insights
+
+### GitHub Pages Deployment
+See [DEPLOY.md](DEPLOY.md) for step-by-step deployment instructions.
 
 ## Data
 
